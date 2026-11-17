@@ -1,6 +1,6 @@
 # Agla Consulting
 
-> Agla Consulting LLC helps businesses turn more leads into paying customers by automating the Lead-to-Cash (L2C) lifecycle with practical AI. Based in the St. Louis, Missouri area; on-site within about 100 miles of St. Louis and remote nationwide. "Agla" is Hindi for "next."
+> Agla Consulting LLC helps businesses streamline their workflows with practical AI, from first inquiry to approved estimate. Its product, Agla L2Q, is built and tested in a development environment on made-up data; a person approves everything that reaches a customer. Based in the St. Louis, Missouri area; on-site within about 100 miles of St. Louis and remote nationwide. "Agla" is Hindi for "next."
 
 ## Who you work with
 
@@ -8,22 +8,21 @@ Founder & Principal Consultant: Steve Heienickle (https://www.linkedin.com/in/st
 
 ## What we do
 
-- **Lead-to-Cash (L2C) automation:** the full lifecycle from first inquiry to payment collected, in five stages:
-  1. Capture (Lead Management): AI agents take in website forms, social leads, chats and emails 24/7, check and clean each lead, reply in minutes and log it in the CRM.
-  2. Qualify (Lead Conversion & Qualification): AI asks qualifying questions, scores leads, converts them to opportunities and books appointments.
-  3. Quote (CPQ: Configure, Price, Quote): the business's pricing rules generate professional proposals in minutes, with automatic follow-up.
-  4. Close (Contract & Order Management): e-signature and deposit requests, and accepted quotes become scheduled jobs or orders.
-  5. Collect (Billing & Collections): automatic invoices, payment links, reminders and accounting sync.
+- **Lead-to-Cash (L2C) workflows:** the lifecycle from first inquiry to payment collected, in five stages. Agla L2Q covers the first four today in a development environment; invoicing and collections are custom work.
+  1. Capture: takes in website form and email leads, stores each one before acknowledging it, and flags duplicates and unclear details.
+  2. Qualify: reads each lead into standard fields and checks the service area.
+  3. Quote: branded estimates built only from the business's own price list and known measurements. A missing measurement means no price and a person is asked.
+  4. Close: a customer proposal page where the customer can accept with a typed-name signature, decline or ask a question. Deposits are not live yet.
+  5. Collect: custom invoicing and collections workflows built around the client's billing terms.
 - **Entry points:** Lead-to-Cash, Opportunity-to-Cash, Quote-to-Cash (Q2C) and Order-to-Cash engagements, starting at the stage where revenue leaks most.
-- **Supporting services:** agentic AI workflows, AI agents for inbound leads, security and access governance.
+- **Supporting services:** agentic AI workflows, AI intake for inbound leads, security and access governance.
 
 ## How we work
 
 - A free, no-obligation consultation.
-- Fixed-scope engagements with outcome, timeline and price agreed up front; pilots measured in weeks.
-- Human review options so owners approve quotes and customer messages until they trust the system.
+- Fixed-scope engagements with outcome and scope agreed up front.
+- A person approves every estimate and customer message. New businesses start in shadow mode, where nothing goes to a customer.
 - Clients own their data, accounts and workflows; no lock-in.
-- KPIs baselined and reported: speed to lead, lead-to-opportunity rate, quote turnaround, quote win rate and days to cash.
 
 ## Who we serve
 
@@ -43,7 +42,7 @@ St. Louis City and County, St. Charles County, Jefferson County, Franklin County
 
 ## Service pages
 
-- AI Agents for Inbound Leads (stages 1-2, Capture & Qualify): https://aglaconsulting.com/ai-lead-capture.html
+- AI Lead Intake (stages 1-2, Capture & Qualify): https://aglaconsulting.com/ai-lead-capture.html
 - Quote & Proposal Automation (stages 3-4, Quote & Close): https://aglaconsulting.com/quote-automation.html
 - Invoicing & Payment Collection (stage 5, Collect): https://aglaconsulting.com/invoice-automation.html
 
@@ -53,7 +52,7 @@ St. Louis City and County, St. Charles County, Jefferson County, Franklin County
 - How to Measure Your Speed to Lead in 30 Minutes: https://aglaconsulting.com/how-to-measure-speed-to-lead.html
 ## How engagements work
 
-1. A free, no-obligation consultation. 2. Fixed-scope pilot, typically a few weeks, run side by side with the client's team. 3. Build and launch on accounts the client owns. 4. Optional monthly management and improvement with KPI reporting.
+1. A free, no-obligation consultation. 2. A fixed-scope pilot, run side by side with the client's team. 3. Build on accounts the client owns. 4. Optional ongoing management and improvement.
 
 ## Policies
 
