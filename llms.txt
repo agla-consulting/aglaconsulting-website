@@ -1,6 +1,6 @@
 # Agla Consulting
 
-> Agla Consulting LLC helps businesses streamline their workflows with practical AI, from first inquiry to approved estimate. Its product, Agla L2Q, is built and tested in a development environment on made-up data; a person approves everything that reaches a customer. Based in the St. Louis, Missouri area; on-site within about 100 miles of St. Louis and remote nationwide. "Agla" is Hindi for "next."
+> Agla Consulting LLC helps businesses streamline their workflows with practical AI, from first inquiry to approved estimate. What we build is built and tested in a development environment on made-up data; a person approves everything that reaches a customer. Remote across the United States, based in St. Louis, Missouri; on-site work by arrangement, most often around St. Louis. "Agla" is Hindi for "next."
 
 ## Who you work with
 
@@ -8,7 +8,7 @@ Founder & Principal Consultant: Steve Heienickle (https://www.linkedin.com/in/st
 
 ## What we do
 
-- **Lead-to-Cash (L2C) workflows:** the lifecycle from first inquiry to payment collected, in five stages. Agla L2Q covers the first four today in a development environment; invoicing and collections are custom work.
+- **Lead-to-Cash (L2C) workflows:** the lifecycle from first inquiry to payment collected, in five stages. Our first build covers the first four today in a development environment; invoicing and collections are custom work.
   1. Capture: takes in website form and email leads, stores each one before acknowledging it, and flags duplicates and unclear details.
   2. Qualify: reads each lead into standard fields and checks the service area.
   3. Quote: branded estimates built only from the business's own price list and known measurements. A missing measurement means no price and a person is asked.
@@ -22,7 +22,7 @@ Founder & Principal Consultant: Steve Heienickle (https://www.linkedin.com/in/st
 - A free, no-obligation consultation.
 - Fixed-scope engagements with outcome and scope agreed up front.
 - A person approves every estimate and customer message. New businesses start in shadow mode, where nothing goes to a customer.
-- Clients own their data, accounts and workflows; no lock-in.
+- Clients own their data, accounts and workflows. You can export your data in open formats.
 
 ## Who we serve
 
@@ -30,7 +30,7 @@ Businesses that rely on inbound leads and quotes: home services and trades, prof
 
 ## Service area
 
-St. Louis City and County, St. Charles County, Jefferson County, Franklin County and the Illinois Metro East (on-site, within about 100 miles of St. Louis), plus remote engagements across the United States.
+St. Louis City and County, St. Charles County, Jefferson County, Franklin County and the Illinois Metro East (on-site by arrangement, most often around St. Louis), plus remote engagements across the United States, which come first.
 
 ## Contact
 
