@@ -1,6 +1,6 @@
 # Agla Consulting
 
-> Agla Consulting LLC helps businesses streamline their workflows with practical AI, from first inquiry to approved estimate. What we build is built and tested in a development environment on made-up data; a person approves everything that reaches a customer. Remote across the United States, based in St. Louis, Missouri; on-site work by arrangement, most often around St. Louis. "Agla" is Hindi for "next."
+> Agla Consulting LLC helps businesses streamline their workflows with practical AI, from first inquiry to approved estimate. What we build is built and tested in a development environment on made-up data, and no customer uses it yet; a person approves everything that reaches a customer. Remote across the United States, based in St. Louis, Missouri; on-site work by arrangement, most often around St. Louis. "Agla" is Hindi for "next."
 
 ## Who you work with
 
@@ -30,7 +30,7 @@ Businesses that rely on inbound leads and quotes: home services and trades, prof
 
 ## Service area
 
-St. Louis City and County, St. Charles County, Jefferson County, Franklin County and the Illinois Metro East (on-site by arrangement, most often around St. Louis), plus remote engagements across the United States, which come first.
+Remote across the United States, with on-site work by arrangement, most often around St. Louis. Based in St. Louis, Missouri.
 
 ## Contact
 
