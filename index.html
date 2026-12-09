@@ -158,9 +158,10 @@
       "sameAs": [
         "https://www.linkedin.com/company/agla-consulting/"
       ],
-      "founder": {
-        "@id": "https://aglaconsulting.com/#steve-heienickle"
-      },
+      "founder": [
+        { "@id": "https://aglaconsulting.com/#steve-heienickle" },
+        { "@id": "https://aglaconsulting.com/#mo-mushtaque" }
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "sales",
@@ -174,7 +175,7 @@
       "@type": "Person",
       "@id": "https://aglaconsulting.com/#steve-heienickle",
       "name": "Steve Heienickle",
-      "jobTitle": "Founder & Principal Consultant",
+      "jobTitle": "Co-founder",
       "worksFor": {
         "@id": "https://aglaconsulting.com/#business"
       },
@@ -190,6 +191,20 @@
         "addressRegion": "MO",
         "addressCountry": "US"
       }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aglaconsulting.com/#mo-mushtaque",
+      "name": "Mo Mushtaque",
+      "jobTitle": "Co-founder",
+      "worksFor": {
+        "@id": "https://aglaconsulting.com/#business"
+      },
+      "image": "https://aglaconsulting.com/mo-mushtaque-headshot.jpg",
+      "url": "https://aglaconsulting.com/#team",
+      "sameAs": [
+        "https://www.linkedin.com/in/mmushtaque/"
+      ]
     },
     {
       "@type": "WebSite",
@@ -225,7 +240,7 @@
           "name": "Will AI talk to my customers, and how do I stay in control?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. A named person approves every estimate before anything reaches your customer. You start in Shadow mode, where nothing is sent while we compare with your own estimates."
+            "text": "No. A named person approves every quote before anything reaches your customer. You start in Shadow mode, where nothing is sent while we compare with your own quotes."
           }
         },
         {
@@ -233,7 +248,7 @@
           "name": "How long does it take to get started?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every engagement starts with a free consultation, then a fixed-scope pilot on the single stage costing you the most. We agree the scope and price up front, and we give a timeline once we have seen your workflow. We expand to the rest of the lifecycle once we have compared the pilot with your own estimates."
+            "text": "Every engagement starts with a free consultation, then a fixed-scope pilot on the single stage costing you the most. We agree the scope and price up front, and we give a timeline once we have seen your workflow. We expand to the rest of the lifecycle once we have compared the pilot with your own quotes."
           }
         },
         {
@@ -307,6 +322,106 @@
     .demo-rec dd { margin: 0; }
     .demo-flag { display: inline-block; margin-top: 12px; font-size: 0.8125rem; font-weight: 600; color: #1e3a8a; background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 9999px; padding: 4px 12px; }
     .demo-note { max-width: 820px; margin: 24px auto 0; text-align: center; font-size: 0.875rem; color: #475569; }
+    /* Step-by-step walkthrough (click-through) */
+    .wt { max-width: 1100px; margin: 0 auto; background: #ffffff; border: 1px solid #e2e8f0; border-top: 3px solid #2563eb; border-radius: 12px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px -12px rgba(15, 23, 42, 0.15); text-align: left; }
+    .wt-grid { display: grid; grid-template-columns: 270px 1fr; }
+    .wt-nav { list-style: none; margin: 0; padding: 18px; border-right: 1px solid #e2e8f0; counter-reset: wts; }
+    .wt-nav li { counter-increment: wts; display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; font-size: 0.875rem; color: #475569; cursor: pointer; }
+    .wt-nav li::before { content: counter(wts); flex: 0 0 24px; height: 24px; border-radius: 50%; border: 1px solid #cbd5e1; text-align: center; font-size: 0.75rem; line-height: 22px; font-weight: 700; color: #475569; background: #ffffff; }
+    .wt-nav li.done { color: #334155; }
+    .wt-nav li.done::before { background: #dbeafe; border-color: #93c5fd; color: #1e3a8a; }
+    .wt-nav li.current { color: #0f172a; font-weight: 700; }
+    .wt-nav li.current::before { background: #2563eb; border-color: #2563eb; color: #ffffff; }
+    .wt-stage { padding: 22px 24px; min-height: 420px; }
+    .wt-step { display: block; margin-bottom: 24px; }
+    .wt-js .wt-step { display: none; margin-bottom: 0; }
+    .wt-js .wt-step.current { display: block; animation: wt-fade 0.35s ease-out; }
+    @keyframes wt-fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .wt-step h3 { font-size: 1.125rem; font-weight: 700; color: #0f172a; margin: 0 0 4px; }
+    .wt-why { color: #475569; font-size: 0.9375rem; margin: 0 0 14px; }
+    .wt-box { background: #f1f5f9; border-radius: 8px; padding: 14px; font-size: 0.9375rem; line-height: 1.55; color: #334155; }
+    .wt-hl { background: #fde68a; border-radius: 3px; padding: 0 2px; }
+    .wt-mask { background: #0f172a; color: #ffffff; border-radius: 3px; padding: 0 6px; font-size: 0.8125rem; letter-spacing: 0.05em; }
+    .wt-rec { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 0.875rem; color: #334155; margin-top: 12px; }
+    .wt-rec dt { font-weight: 700; color: #0f172a; }
+    .wt-rec dd { margin: 0; }
+    .wt-chip { display: inline-block; margin: 10px 8px 0 0; font-size: 0.8125rem; font-weight: 600; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 9999px; padding: 4px 12px; }
+    .wt-chip.stop { color: #7c2d12; background: #fff7ed; border-color: #fed7aa; }
+    .wt-chip.ok { color: #14532d; background: #f0fdf4; border-color: #bbf7d0; }
+    .wt-tbl { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin-top: 4px; }
+    .wt-tbl th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; border-bottom: 1px solid #cbd5e1; padding: 6px 0; }
+    .wt-tbl td { padding: 8px 0; border-bottom: 1px solid #f1f5f9; vertical-align: top; color: #334155; }
+    .wt-tbl td:last-child, .wt-tbl th:last-child { text-align: right; white-space: nowrap; }
+    .wt-tbl small { display: block; color: #475569; font-size: 0.75rem; }
+    .wt-check { list-style: none; margin: 12px 0 0; padding: 0; font-size: 0.9rem; color: #334155; }
+    .wt-check li { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid #f1f5f9; opacity: 0; transform: translateX(-6px); }
+    .wt-check li::before { content: "\2713"; color: #16a34a; font-weight: 800; }
+    .wt-check li.warn::before { content: "!"; color: #c2410c; }
+    .wt-js .wt-step.current .wt-check li { animation: wt-row 0.4s ease-out forwards; }
+    .wt-js .wt-step.current .wt-check li:nth-child(2) { animation-delay: 0.35s; }
+    .wt-js .wt-step.current .wt-check li:nth-child(3) { animation-delay: 0.7s; }
+    .wt-js .wt-step.current .wt-check li:nth-child(4) { animation-delay: 1.05s; }
+    .wt-js .wt-step.current .wt-check li:nth-child(5) { animation-delay: 1.4s; }
+    @keyframes wt-row { to { opacity: 1; transform: none; } }
+    /* AI engine and team strips */
+    .wt-ai, .wt-team { display: flex; gap: 12px; align-items: flex-start; border-radius: 10px; padding: 12px 14px; margin: 8px 0 14px; }
+    .wt-ai { background: linear-gradient(135deg, #eef2ff, #f5f3ff); border: 1px solid #c7d2fe; }
+    .wt-team { background: #f0fdf4; border: 1px solid #bbf7d0; margin-top: 14px; }
+    .wt-ai p, .wt-team p, .wt-sum p { margin: 0; font-size: 0.9375rem; line-height: 1.55; color: #1e293b; }
+    .wt-ai-badge, .wt-team-badge { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; border-radius: 9999px; padding: 4px 10px; white-space: nowrap; }
+    .wt-ai-badge { color: #ffffff; background: linear-gradient(135deg, #4f46e5, #7c3aed); }
+    .wt-ai-badge::before { content: "\2726"; font-size: 0.75rem; }
+    .wt-team-badge { color: #14532d; background: #dcfce7; border: 1px solid #86efac; }
+    .wt-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; max-width: 640px; }
+    .wt-sum > div { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; background: #f8fafc; }
+    .wt-tally { font-size: 0.8125rem; color: #334155; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .wt-tally b { color: #4f46e5; }
+    .wt-tally .t b { color: #15803d; }
+    @media (max-width: 760px) { .wt-ai, .wt-team { flex-direction: column; gap: 8px; } .wt-sum { grid-template-columns: 1fr; } }
+    .wt-ba { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 600px; }
+    .wt-ba figure { margin: 0; }
+    .wt-ba svg { width: 100%; height: auto; border: 1px solid #cbd5e1; border-radius: 8px; display: block; }
+    .wt-ba figcaption { font-size: 0.8125rem; color: #475569; margin-top: 6px; text-align: center; }
+    /* PDF viewer */
+    .pdfv { border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; max-width: 640px; }
+    .pdfv-bar { display: flex; gap: 16px; justify-content: space-between; align-items: center; background: #334155; color: #e2e8f0; font-size: 0.8125rem; padding: 8px 14px; }
+    .pdfv-file { font-weight: 600; color: #ffffff; }
+    .pdfv-body { background: #e5e7eb; padding: 16px; max-height: 520px; overflow: auto; }
+    .pdf { position: relative; background: #ffffff; max-width: 520px; margin: 0 auto; aspect-ratio: 8.5 / 11; padding: 22px 24px 40px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18); font-size: 11px; color: #1f2937; overflow: hidden; }
+    .pdf-hd { display: flex; justify-content: space-between; border-bottom: 3px solid #1d4ed8; padding-bottom: 8px; margin-bottom: 10px; }
+    .pdf-bn { font-weight: 800; font-size: 15px; color: #1d4ed8; }
+    .pdf-to { margin: 0 0 8px; }
+    .pdf-tbl { width: 100%; border-collapse: collapse; }
+    .pdf-tbl th { text-align: left; border-bottom: 1px solid #cbd5e1; padding: 3px 4px; font-size: 10.5px; }
+    .pdf-tbl td { padding: 3px 4px; font-size: 10.5px; border-bottom: 1px solid #f1f5f9; }
+    .pdf-tbl th:last-child, .pdf-tbl td:last-child, .pdf-tbl .r { text-align: right; }
+    .pdf-total td { font-weight: 800; border-top: 2px solid #1f2937; border-bottom: 0; }
+    .pdf-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0 2px; }
+    .pdf-imgs figure { margin: 0; text-align: center; }
+    .pdf-imgs svg { width: 100%; height: auto; border: 1px solid #e2e7ee; border-radius: 4px; display: block; }
+    .pdf-imgs figcaption { font-size: 8.5px; color: #64748b; margin-top: 2px; }
+    .pdf-cap { font-size: 8px; color: #64748b; text-align: center; margin: 0 0 6px; }
+    .pdf-foot { position: absolute; bottom: 10px; left: 24px; right: 24px; font-size: 8.5px; color: #64748b; border-top: 1px solid #e2e7ee; padding-top: 4px; }
+    .pdfv-approve { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 10px 14px; border-top: 1px solid #e2e8f0; background: #ffffff; font-size: 0.875rem; color: #334155; }
+    .wt-ctl { display: none; gap: 10px; justify-content: space-between; align-items: center; padding: 14px 24px; border-top: 1px solid #e2e8f0; flex-wrap: wrap; }
+    .wt-js .wt-ctl { display: flex; }
+    .wt-ctl .wt-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .wt-ctl button { font: inherit; font-weight: 600; font-size: 0.9375rem; padding: 10px 18px; border-radius: 8px; border: 1px solid #2563eb; background: #2563eb; color: #ffffff; cursor: pointer; min-height: 44px; }
+    .wt-ctl button.sec { background: #ffffff; color: #1d4ed8; }
+    .wt-ctl button:disabled { opacity: 0.45; cursor: default; }
+    .wt-ctl button[hidden] { display: none; }
+    .wt-ctl button:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+    .wt-count { font-size: 0.8125rem; color: #475569; }
+    @media (max-width: 760px) { .wt-grid { grid-template-columns: 1fr; } .wt-nav { border-right: 0; border-bottom: 1px solid #e2e8f0; } }
+    @media (prefers-reduced-motion: reduce) { .wt-check li { opacity: 1; transform: none; } }
+    /* Co-founders */
+    .founders { max-width: 760px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .founder { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px -12px rgba(15, 23, 42, 0.15); }
+    .founder-photo { width: 180px; height: 180px; border-radius: 9999px; overflow: hidden; margin: 0 auto 18px; background: #f1f5f9; }
+    .founder-photo img, .founder-photo picture { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .founder h3 { font-size: 1.375rem; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .founder-role { color: #2563eb; font-weight: 600; margin-bottom: 16px; }
+    @media (max-width: 640px) { .founders { grid-template-columns: 1fr; } }
     /* Hero */
     .hero { padding-top: 140px; padding-bottom: 60px; padding-left: 24px; padding-right: 24px; max-width: 1200px; margin: 0 auto; text-align: center; }
     .badge { display: inline-block; background-color: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); font-size: 0.875rem; font-weight: 600; padding: 4px 14px; border-radius: 9999px; margin-bottom: 20px; }
@@ -537,7 +652,7 @@
     <section class="hero">
       <div class="badge">Agla (अगला) means &ldquo;next&rdquo; &middot; Practical AI for businesses</div>
       <h1>Streamline your workflows<br><span>with practical AI.</span></h1>
-      <p>Agla Consulting helps service businesses streamline their workflows with AI, with a named person approving what reaches the customer. We take the leads a business already receives, build a priced, branded estimate from that business&#39;s own price rules, and wait for a person to approve it before anything reaches the customer.</p>
+      <p>Agla Consulting helps service businesses streamline their workflows with AI, with a named person approving what reaches the customer. We take the leads a business already receives, build a priced, branded quote from that business&#39;s own price rules, and wait for a person to approve it before anything reaches the customer.</p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; font-size: 0.9375rem; color: #cbd5e1;">
         <span style="background: rgba(30, 41, 59, 0.8); border: 1px solid #334155; padding: 6px 16px; border-radius: 9999px;">✓ Lead-to-cash expertise</span>
         <span style="background: rgba(30, 41, 59, 0.8); border: 1px solid #334155; padding: 6px 16px; border-radius: 9999px;">✓ Fixed-scope pilots</span>
@@ -553,52 +668,236 @@
     <!-- Proof strip -->
     <section id="roi" class="roi-section">
       <div class="roi-grid">
-        <div class="roi-item"><div class="roi-value">Fixed Scope</div><div class="roi-label">Price Agreed Up Front</div><div class="roi-desc">Pilots target one workflow, at a price agreed before we start. We expand once we have compared the pilot with your own estimates.</div></div>
-        <div class="roi-item"><div class="roi-value">Shadow First</div><div class="roi-label">Nothing Is Sent</div><div class="roi-desc">Your staff keep estimating while we compare on the same leads. Nothing reaches a customer during the pilot.</div></div>
+        <div class="roi-item"><div class="roi-value">Fixed Scope</div><div class="roi-label">Price Agreed Up Front</div><div class="roi-desc">Pilots target one workflow, at a price agreed before we start. We expand once we have compared the pilot with your own quotes.</div></div>
+        <div class="roi-item"><div class="roi-value">Shadow First</div><div class="roi-label">Nothing Is Sent</div><div class="roi-desc">Your staff keep quoting while we compare on the same leads. Nothing reaches a customer during the pilot.</div></div>
         <div class="roi-item"><div class="roi-value">Your Rules</div><div class="roi-label">Your Price List</div><div class="roi-desc">Prices come only from your own rules and known measurements. AI never sets a price.</div></div>
         <div class="roi-item"><div class="roi-value">Web &amp; Email</div><div class="roi-label">Where Leads Arrive</div><div class="roi-desc">Leads from web forms and email notifications are stored before they are acknowledged.</div></div>
-        <div class="roi-item"><div class="roi-value">Human Review</div><div class="roi-label">You Stay in Control</div><div class="roi-desc">A named person approves every estimate before anything reaches the customer.</div></div>
+        <div class="roi-item"><div class="roi-value">Human Review</div><div class="roi-label">You Stay in Control</div><div class="roi-desc">A named person approves every quote before anything reaches the customer.</div></div>
         <div class="roi-item"><div class="roi-value">Per Business</div><div class="roi-label">Set Up by Configuration</div><div class="roi-desc">What we build is configured for each business, so a new business or price book is set up without new software.</div></div>
       </div>
     </section>
 
     <!-- See it in action -->
     <section id="example" class="services-section" aria-labelledby="example-title">
-      <p class="l2c-note" style="margin: 0 auto 40px;"><strong>Built and tested in our development environment on made-up data. No customer uses it yet.</strong> Real use waits for the legal terms and insurance.</p>
-      <h2 class="section-title" id="example-title">An Example of How an Engagement Works</h2>
-      <p class="section-subtitle"><strong>Illustration from our development environment, made-up data.</strong> One inquiry, from the first message to a priced estimate waiting for a person to approve it. The customer below is fictional.</p>
-      <div class="demo-grid">
-        <article class="demo-card">
-          <p class="demo-step">1 &middot; The inquiry arrives</p>
-          <h3>Website quote form, Saturday 9:47 pm</h3>
-          <p class="demo-meta">What the customer typed</p>
-          <div class="demo-msg">need gutters cleaned + power wash driveway. 2 story house on oak ridge dr in chesterfield, can u come this week?? dana 555 010 0142 dana.r@example.com</div>
-        </article>
-        <article class="demo-card">
-          <p class="demo-step">2 &middot; Cleaned, checked and enriched</p>
-          <h3>A complete, organized record</h3>
-          <dl class="demo-rec">
-            <dt>Name</dt><dd>Dana R.</dd>
-            <dt>Phone</dt><dd>(555) 010-0142</dd>
-            <dt>Email</dt><dd>dana.r@example.com</dd>
-            <dt>Service</dt><dd>Gutter cleaning + driveway wash</dd>
-            <dt>Home</dt><dd>2-story</dd>
-            <dt>Area</dt><dd>Chesterfield, MO (in your service area)</dd>
-            <dt>Timing</dt><dd>This week</dd>
-            <dt>Source</dt><dd>Website form</dd>
-            <dt>Check</dt><dd>New customer, no duplicate. House number missing.</dd>
-          </dl>
-          <span class="demo-flag">Ready to quote once the address is confirmed</span>
-        </article>
-        <article class="demo-card">
-          <p class="demo-step">3 &middot; The estimate</p>
-          <h3>Priced from your own rules</h3>
-          <p class="demo-meta">Prepared for a person to review</p>
-          <div class="demo-msg">Gutter cleaning and driveway wash, each priced from the business&#39;s own price list, with the steps shown for every line. The house number is missing, so no price is shown yet and a person is asked.</div>
-          <span class="demo-flag">Nothing reaches the customer until a person approves it</span>
-        </article>
+      <h2 class="section-title" id="example-title">Watch the AI Engine Build a Quote</h2>
+      <p class="section-subtitle">One inquiry arrives on a Saturday night. The AI engine reads it, checks it, looks up the home, prices it from your price list, draws the before and after, and lays out the branded PDF. Your team steps in three times: to confirm, to fill one gap, and to approve.</p>
+      <div class="wt" id="wt" role="region" aria-label="Step-by-step walkthrough">
+        <div class="wt-grid">
+          <ol class="wt-nav" id="wt-nav" aria-label="Steps">
+            <li>The inquiry arrives</li>
+            <li>Read into standard fields</li>
+            <li>Sensitive data masked</li>
+            <li>Address checked against public records</li>
+            <li>Service area checked</li>
+            <li>The one missing detail</li>
+            <li>Priced from your price list</li>
+            <li>Before and after picture</li>
+            <li>The PDF quote, ready for approval</li>
+          </ol>
+          <div class="wt-stage" aria-live="polite">
+
+            <section class="wt-step">
+              <h3>1 &middot; The inquiry arrives</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Picks up the website form at 9:47 pm on Saturday, while your office is closed, and stores it before anything else happens. No inquiry waits in an inbox until Monday, and none is lost.</p></div>
+              <div class="wt-team"><span class="wt-team-badge">Your team</span><p>Nothing yet.</p></div>
+              <div class="wt-box">need gutters cleaned + power wash driveway. 2 story house on oak ridge dr in chesterfield, can u come this week?? dana 555 010 0142</div>
+            </section>
+
+            <section class="wt-step">
+              <h3>2 &middot; Read into standard fields</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Reads a rushed message full of shorthand the way a person would: &ldquo;2 story&rdquo; is the home type, &ldquo;power wash driveway&rdquo; is a service, &ldquo;dana 555 010 0142&rdquo; is a name and a phone number. Nobody retypes anything.</p></div>
+              <div class="wt-team"><span class="wt-team-badge">Your team</span><p>Nothing to retype.</p></div>
+              <div class="wt-box">need <span class="wt-hl">gutters cleaned</span> + <span class="wt-hl">power wash driveway</span>. <span class="wt-hl">2 story</span> house on <span class="wt-hl">oak ridge dr in chesterfield</span>, can u come <span class="wt-hl">this week</span>?? <span class="wt-hl">dana</span> <span class="wt-hl">555 010 0142</span></div>
+              <dl class="wt-rec">
+                <dt>Name</dt><dd>Dana R.</dd>
+                <dt>Phone</dt><dd>(555) 010-0142</dd>
+                <dt>Services</dt><dd>Gutter cleaning, driveway wash</dd>
+                <dt>Home</dt><dd>2-story</dd>
+                <dt>Timing</dt><dd>This week</dd>
+              </dl>
+            </section>
+
+            <section class="wt-step">
+              <h3>3 &middot; Sensitive data masked</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Screens every message for sensitive data and masks it the moment the inquiry arrives, so it never sits in your records.</p></div>
+              <div class="wt-box">&ldquo;&hellip;you can put the deposit on my card <span class="wt-mask">&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull;</span>&rdquo;</div>
+              <span class="wt-chip ok">Masked on arrival</span>
+            </section>
+
+            <section class="wt-step">
+              <h3>4 &middot; Address checked against public records</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Looks the home up in public property records, such as the county&#39;s, and pulls what matters for the quote: stories, year built, front material, size. No one has to drive by or search the county site.</p></div>
+              <ul class="wt-check">
+                <li>Street found: Oak Ridge Dr, Chesterfield, MO</li>
+                <li class="warn">House number missing: two homes on the street match &ldquo;2-story&rdquo;</li>
+                <li>Most likely match: 1234 Oak Ridge Dr</li>
+                <li>Public record: 2 stories, built 1994, brick front, about 2,400 sq ft</li>
+                <li class="warn">Your team confirms the house number with the customer</li>
+              </ul>
+              <div class="wt-team"><span class="wt-team-badge">Your team</span><p>One check: confirm the house number. The engine never guesses.</p></div>
+            </section>
+
+            <section class="wt-step">
+              <h3>5 &middot; Service area checked</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Checks the inquiry against the ZIP codes you serve, so your team never spends time quoting a job you would turn down.</p></div>
+              <dl class="wt-rec">
+                <dt>Inquiry</dt><dd>Chesterfield, MO</dd>
+                <dt>Your service area</dt><dd>The ZIP codes you serve</dd>
+                <dt>Result</dt><dd>Inside the service area</dd>
+              </dl>
+              <span class="wt-chip ok">In your service area</span>
+            </section>
+
+            <section class="wt-step">
+              <h3>6 &middot; The one missing detail</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Works out exactly what it still needs to price the job and asks for only that, so no number is guessed and nobody hunts for what is missing.</p></div>
+              <dl class="wt-rec">
+                <dt>Gutter cleaning</dt><dd>2-story home: known</dd>
+                <dt>Driveway wash</dt><dd>Driveway area: <strong>missing</strong></dd>
+              </dl>
+              <div class="wt-team"><span class="wt-team-badge">Your team</span><p>One entry: the driveway area. The price follows at once.</p></div>
+            </section>
+
+            <section class="wt-step">
+              <h3>7 &middot; Priced from your price list</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Applies your own price list line by line and shows the rule behind each amount. Every quote is priced the same way, whoever is in the office. AI never invents or changes a price: your rules set every number.</p></div>
+              <table class="wt-tbl">
+                <thead><tr><th scope="col">Line</th><th scope="col">Amount</th></tr></thead>
+                <tbody>
+                  <tr><td>Gutter cleaning<small>2-story home, price list rule G-2</small></td><td>$140.00</td></tr>
+                  <tr><td>Driveway wash<small>Area added by your team, price list rule D-1</small></td><td>$95.00</td></tr>
+                  <tr><td><strong>Subtotal</strong><small>Sales tax is added at your rate on the quote</small></td><td><strong>$235.00</strong></td></tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="wt-step">
+              <h3>8 &middot; Before and after picture</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Draws a before and after of a home like this one, from what it learned: the area, the year it was built, its style and the work quoted. The customer sees the result they are paying for, not just a line item. Both pictures are labeled illustrations.</p></div>
+              <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+                <defs>
+                  <symbol id="wt-house-before" viewBox="0 0 240 160">
+                    <rect x="0" y="0" width="240" height="160" fill="#cbd5e1"/>
+                    <rect x="0" y="124" width="240" height="36" fill="#84a37a"/>
+                    <polygon points="150,160 196,124 226,124 214,160" fill="#a8a29e" stroke="#78716c"/>
+                    <ellipse cx="190" cy="146" rx="10" ry="4" fill="#57534e" opacity="0.45"/>
+                    <ellipse cx="206" cy="134" rx="7" ry="3" fill="#57534e" opacity="0.4"/>
+                    <rect x="40" y="58" width="132" height="66" fill="#d6cfb8" stroke="#78716c"/>
+                    <rect x="40" y="90" width="132" height="34" fill="#92400e" opacity="0.7"/>
+                    <ellipse cx="62" cy="72" rx="6" ry="12" fill="#4d7c0f" opacity="0.3"/>
+                    <ellipse cx="120" cy="70" rx="5" ry="10" fill="#4d7c0f" opacity="0.28"/>
+                    <polygon points="30,58 106,18 182,58" fill="#57534e"/>
+                    <rect x="30" y="56" width="152" height="4" fill="#8a7f5a" stroke="#57534e"/>
+                    <circle cx="48" cy="55" r="3" fill="#4d7c0f"/><circle cx="82" cy="54" r="3.5" fill="#78350f"/><circle cx="120" cy="55" r="3" fill="#4d7c0f"/><circle cx="160" cy="54" r="3.5" fill="#78350f"/>
+                    <rect x="172" y="70" width="56" height="54" fill="#d6cfb8" stroke="#78716c"/>
+                    <polygon points="166,72 200,50 234,72" fill="#57534e"/>
+                    <rect x="166" y="70" width="68" height="3" fill="#8a7f5a"/>
+                    <circle cx="186" cy="69" r="2.5" fill="#4d7c0f"/><circle cx="214" cy="69" r="2.5" fill="#78350f"/>
+                    <rect x="178" y="86" width="44" height="38" fill="#d6d3d1" stroke="#78716c"/>
+                    <rect x="56" y="66" width="22" height="18" fill="#94a3b8" stroke="#78716c"/>
+                    <rect x="134" y="66" width="22" height="18" fill="#94a3b8" stroke="#78716c"/>
+                    <rect x="56" y="98" width="22" height="18" fill="#94a3b8" stroke="#78716c"/>
+                    <rect x="134" y="98" width="22" height="18" fill="#94a3b8" stroke="#78716c"/>
+                    <rect x="96" y="96" width="20" height="28" fill="#1e3a8a"/>
+                  </symbol>
+                  <symbol id="wt-house-after" viewBox="0 0 240 160">
+                    <rect x="0" y="0" width="240" height="160" fill="#bae6fd"/>
+                    <rect x="0" y="124" width="240" height="36" fill="#86efac"/>
+                    <polygon points="150,160 196,124 226,124 214,160" fill="#f5f5f4" stroke="#a8a29e"/>
+                    <rect x="40" y="58" width="132" height="66" fill="#fef3c7" stroke="#78716c"/>
+                    <rect x="40" y="90" width="132" height="34" fill="#b45309" opacity="0.8"/>
+                    <polygon points="30,58 106,18 182,58" fill="#57534e"/>
+                    <rect x="30" y="56" width="152" height="4" fill="#ffffff" stroke="#94a3b8"/>
+                    <rect x="172" y="70" width="56" height="54" fill="#fef3c7" stroke="#78716c"/>
+                    <polygon points="166,72 200,50 234,72" fill="#57534e"/>
+                    <rect x="166" y="70" width="68" height="3" fill="#ffffff"/>
+                    <rect x="178" y="86" width="44" height="38" fill="#fafaf9" stroke="#78716c"/>
+                    <rect x="56" y="66" width="22" height="18" fill="#bfdbfe" stroke="#78716c"/>
+                    <rect x="134" y="66" width="22" height="18" fill="#bfdbfe" stroke="#78716c"/>
+                    <rect x="56" y="98" width="22" height="18" fill="#bfdbfe" stroke="#78716c"/>
+                    <rect x="134" y="98" width="22" height="18" fill="#bfdbfe" stroke="#78716c"/>
+                    <rect x="96" y="96" width="20" height="28" fill="#1e3a8a"/>
+                  </symbol>
+                </defs>
+              </svg>
+              <div class="wt-ba">
+                <figure>
+                  <svg viewBox="0 0 240 160" role="img" aria-label="Before: drawing of a two-story brick-front home with full gutters, stained siding and a dirty driveway, illustration"><use href="#wt-house-before"/></svg>
+                  <figcaption><strong>Before:</strong> typical condition (illustration)</figcaption>
+                </figure>
+                <figure>
+                  <svg viewBox="0 0 240 160" role="img" aria-label="After: the same drawing with clean gutters, clean siding and a washed driveway, illustration"><use href="#wt-house-after"/></svg>
+                  <figcaption><strong>After:</strong> proposed result (illustration)</figcaption>
+                </figure>
+              </div>
+              <dl class="wt-rec">
+                <dt>Drawn from</dt><dd>Built 1994, 2 stories, brick front, two-car garage</dd>
+                <dt>Work shown</dt><dd>Gutter cleaning, driveway wash</dd>
+                <dt>Label</dt><dd>Illustration of a home like yours, not a photo of your home</dd>
+              </dl>
+              <p class="wt-why" style="margin-top:12px">When the customer sends a photo, that photo is the &ldquo;before&rdquo; and AI edits it into the &ldquo;after&rdquo;.</p>
+            </section>
+
+            <section class="wt-step">
+              <h3>9 &middot; The PDF quote, ready for approval</h3>
+              <div class="wt-ai"><span class="wt-ai-badge">AI engine</span><p>Lays out the branded PDF quote with your logo, prices, the before and after and your terms, and puts it at the top of the review queue.</p></div>
+              <div class="wt-team"><span class="wt-team-badge">Your team</span><p>Review and approve. Nothing reaches the customer before that.</p></div>
+              <div class="pdfv" role="group" aria-label="PDF viewer showing the quote">
+                <div class="pdfv-bar">
+                  <span class="pdfv-file">quote-Q-0001-1.pdf</span>
+                  <span>Page 1 of 1</span>
+                  <span>100%</span>
+                </div>
+                <div class="pdfv-body">
+                  <div class="pdf">
+                    <div class="pdf-hd">
+                      <div><div class="pdf-bn">Your Company Name</div><div>Exterior cleaning</div></div>
+                      <div style="text-align:right"><b>QUOTE Q-0001-1</b><br>Valid for 30 days</div>
+                    </div>
+                    <p class="pdf-to"><b>Prepared for</b> Dana R.<br>1234 Oak Ridge Dr, Chesterfield, MO</p>
+                    <table class="pdf-tbl">
+                      <thead><tr><th>Service</th><th>Qty</th><th>Amount</th></tr></thead>
+                      <tbody>
+                        <tr><td>Gutter cleaning, 2-story home</td><td>1</td><td>$140.00</td></tr>
+                        <tr><td>Driveway wash</td><td>1</td><td>$95.00</td></tr>
+                        <tr><td colspan="2" class="r">Subtotal</td><td>$235.00</td></tr>
+                        <tr><td colspan="2" class="r">Sales tax (8%)</td><td>$18.80</td></tr>
+                        <tr class="pdf-total"><td colspan="2" class="r">Total</td><td>$253.80</td></tr>
+                      </tbody>
+                    </table>
+                    <div class="pdf-imgs">
+                      <figure><svg viewBox="0 0 240 160" role="img" aria-label="Before, illustration"><use href="#wt-house-before"/></svg><figcaption>Before: typical condition (illustration)</figcaption></figure>
+                      <figure><svg viewBox="0 0 240 160" role="img" aria-label="After, illustration"><use href="#wt-house-after"/></svg><figcaption>After: proposed result (illustration)</figcaption></figure>
+                    </div>
+                    <p class="pdf-cap">Illustration of a home like yours, not a photo of your home: an AI-generated picture of the proposed work.</p>
+                    <div class="pdf-foot">Prices are based on the information provided and are confirmed on site.</div>
+                  </div>
+                </div>
+                <div class="pdfv-approve">
+                  <span>Approver: <strong>Business Owner</strong></span>
+                  <span class="wt-chip" style="margin:0">Awaiting approval</span>
+                  <span class="wt-chip" style="margin:0">Nothing is sent to the customer yet</span>
+                </div>
+              </div>
+              <div class="wt-sum">
+                <div><span class="wt-ai-badge">AI engine</span><p>Captured, read, screened, looked up, checked, priced, drew the before and after, and laid out the PDF.</p></div>
+                <div><span class="wt-team-badge">Your team</span><p>Three actions: confirmed the house number, added the driveway area, approved.</p></div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+        <div class="wt-ctl">
+          <span class="wt-tally"><span class="wt-count" id="wt-count">Step 1 of 9</span><span>AI engine tasks: <b id="wt-ai-n">1</b></span><span class="t">Your team&#39;s actions: <b id="wt-team-n">0</b></span></span>
+          <div class="wt-btns">
+            <button type="button" class="sec" id="wt-back">Back</button>
+            <button type="button" id="wt-next">Next step</button>
+            <button type="button" class="sec" id="wt-play">Play all</button>
+            <button type="button" class="sec" id="wt-replay" hidden>Replay</button>
+          </div>
+        </div>
       </div>
-      <p class="demo-note">Illustration only. The details of each step are set up around your services, your questions and your rules. <a class="learn-more" style="margin-top:0" href="slow-lead-follow-up-costs-jobs.html">Why slow follow-up costs jobs</a></p>
+      <p class="demo-note">The details of each step are set up around your services, your questions and your rules. <a class="learn-more" style="margin-top:0" href="slow-lead-follow-up-costs-jobs.html">Why slow follow-up costs jobs</a></p>
     </section>
 
     <!-- Lead-to-Cash lifecycle -->
@@ -636,7 +935,7 @@
           <div class="stage-label leak">Where revenue leaks</div>
           <p>Quotes take days, pricing varies by who wrote it, and nobody follows up.</p>
           <div class="stage-label fix">What we automate</div>
-          <p>Your own price rules generate a priced, branded estimate. Every line shows how it was priced. A missing measurement means no price and a person is asked. A person approves it before it reaches the customer.</p>
+          <p>Your own price rules generate a priced, branded quote. Every line shows how it was priced. A missing measurement means no price and a person is asked. A person approves it before it reaches the customer.</p>
           <div class="stage-label track">We measure</div>
           <p><strong>Quote turnaround:</strong> time from qualified opportunity to quote delivered.</p>
           <a class="learn-more" href="quote-automation.html">Learn more<span class="visually-hidden"> about quote and proposal automation</span></a>
@@ -648,7 +947,7 @@
           <div class="stage-label leak">Where revenue leaks</div>
           <p>Approved quotes stall waiting on signatures, deposits or scheduling.</p>
           <div class="stage-label fix">What we automate</div>
-          <p>The customer reads the estimate on a proposal page and accepts with a typed-name signature, declines or asks a question. Deposits are not live yet.</p>
+          <p>The customer reads the quote on a proposal page and accepts with a typed-name signature, declines or asks a question. Deposits are not live yet.</p>
           <div class="stage-label track">We measure</div>
           <p><strong>Quote win rate:</strong> share of quotes that turn into signed work.</p>
           <a class="learn-more" href="quote-automation.html">Learn more<span class="visually-hidden"> about closing and e-signature automation</span></a>
@@ -671,28 +970,28 @@
 
     <!-- Who you'll work with -->
     <section id="team" class="services-section" aria-labelledby="team-title">
-      <h2 class="section-title team-title" id="team-title">Who You'll Work With</h2>
-      <div class="team-card">
-        <div class="team-id">
-          <div class="team-photo"><picture><source srcset="steve-heienickle-headshot-256.webp" type="image/webp"><img src="steve-heienickle-headshot-256.jpg" alt="Steve Heienickle, founder of Agla Consulting" width="128" height="128" loading="lazy" decoding="async"></picture></div>
+      <h2 class="section-title" id="team-title">Who You'll Work With</h2>
+      <p class="section-subtitle">Meet co-founders Steve Heienickle and Mo Mushtaque. Together they bring more than 50 years of experience in consulting, solutions delivery leadership and operations, for clients from owner-operated businesses to large enterprises.</p>
+      <div class="founders">
+        <article class="founder">
+          <div class="founder-photo"><picture><source srcset="steve-heienickle-headshot.webp" type="image/webp"><img src="steve-heienickle-headshot.jpg" alt="Steve Heienickle" width="180" height="180" loading="lazy" decoding="async"></picture></div>
           <h3>Steve Heienickle</h3>
-          <p class="team-role">Founder &amp; Principal Consultant</p>
-          <p class="team-loc">St. Louis, Missouri</p>
-          <a class="team-linkedin" href="https://www.linkedin.com/in/steveheienickle" target="_blank" rel="noopener" aria-label="Steve Heienickle on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Connect on LinkedIn</a>
-        </div>
-        <dl class="team-facts">
-          <div class="team-fact"><dt>Who</dt><dd>The founder is your consultant. You work with me directly, from the first conversation through launch and support.</dd></div>
-          <div class="team-fact"><dt>What</dt><dd>Software and AI that take in your leads, build a priced estimate from your own rules, and keep a person in control of what reaches your customers.</dd></div>
-          <div class="team-fact"><dt>How</dt><dd>Fixed-scope pilots that run side by side with your team. You approve what reaches customers.</dd></div>
-          <div class="team-fact"><dt>Why</dt><dd>25+ years building order-to-cash systems at enterprise scale, plus running a small business of my own. I know what it&#39;s like when the owner is also the help desk.</dd></div>
-        </dl>
+          <p class="founder-role">Co-founder</p>
+          <a class="team-linkedin" href="https://www.linkedin.com/in/steveheienickle" target="_blank" rel="noopener" aria-label="Steve Heienickle on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        </article>
+        <article class="founder">
+          <div class="founder-photo"><img src="mo-mushtaque-headshot.jpg" alt="Mo Mushtaque" width="180" height="180" loading="lazy" decoding="async"></div>
+          <h3>Mo Mushtaque</h3>
+          <p class="founder-role">Co-founder</p>
+          <a class="team-linkedin" href="https://www.linkedin.com/in/mmushtaque/" target="_blank" rel="noopener" aria-label="Mo Mushtaque on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        </article>
       </div>
     </section>
 
     <!-- Services -->
     <section id="services" class="services-section">
       <h2 class="section-title">What We Build</h2>
-      <p class="section-subtitle">What runs behind our first build, from the first inquiry to an estimate a person has approved.</p>
+      <p class="section-subtitle">What runs behind our first build, from the first inquiry to a quote a person has approved.</p>
       <div class="grid">
         <article class="card">
           <div class="icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12h6M9 16h6M7 3h7l5 5v11a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2zM14 3v5h5"></path></svg></div>
@@ -709,7 +1008,7 @@
         <article class="card">
           <div class="icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div>
           <h3>A Person Approves</h3>
-          <p>Anything the platform cannot price goes to a person with the reason. A named person reviews and approves every estimate before anything reaches the customer.</p>
+          <p>Anything the platform cannot price goes to a person with the reason. A named person reviews and approves every quote before anything reaches the customer.</p>
         </article>
 
         <article class="card">
@@ -720,15 +1019,15 @@
 
         <article class="card">
           <div class="icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg></div>
-          <h3>Estimates &amp; Proposals</h3>
-          <p>A branded PDF estimate with revisions, and a customer page where the customer can read it, accept with a typed-name signature, decline or ask a question.</p>
+          <h3>Quotes &amp; Proposals</h3>
+          <p>A branded PDF quote with revisions, and a customer page where the customer can read it, accept with a typed-name signature, decline or ask a question.</p>
           <a class="learn-more" href="ai-lead-capture.html">Learn more<span class="visually-hidden"> about AI agents for inbound leads</span></a>
         </article>
 
         <article class="card">
           <div class="icon-box"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
           <h3>Control, Reporting &amp; Security</h3>
-          <p>A named person approves every estimate. Each business has its own data and access, and every change is recorded.</p>
+          <p>A named person approves every quote. Each business has its own data and access, and every change is recorded.</p>
         </article>
 
       </div>
@@ -777,15 +1076,15 @@
           <div class="process-num" aria-hidden="true">2</div>
           <h3><span class="visually-hidden">Step 2: </span>Fixed-scope pilot</h3>
           <p class="process-when">Scope and price agreed up front</p>
-          <p>We start in Shadow mode on the one workflow costing you the most. Your staff keep estimating, we compare on the same leads, and nothing is sent to customers.</p>
+          <p>We start in Shadow mode on the one workflow costing you the most. Your staff keep quoting, we compare on the same leads, and nothing is sent to customers.</p>
           <p class="process-out"><strong>You get:</strong> Baseline and pilot results on the metrics you care about, at a price agreed up front.</p>
         </li>
         <li class="process-step">
           <div class="process-num" aria-hidden="true">3</div>
           <h3><span class="visually-hidden">Step 3: </span>Build &amp; launch</h3>
           <p class="process-when">After you approve the pilot</p>
-          <p>You decide when to go live, from the evidence. We set up your lead sources and approval steps, and train your team on the new workflow. A named person approves every estimate.</p>
-          <p class="process-out"><strong>You get:</strong> A documented workflow with a named person approving every estimate.</p>
+          <p>You decide when to go live, from the evidence. We set up your lead sources and approval steps, and train your team on the new workflow. A named person approves every quote.</p>
+          <p class="process-out"><strong>You get:</strong> A documented workflow with a named person approving every quote.</p>
         </li>
         <li class="process-step">
           <div class="process-num" aria-hidden="true">4</div>
@@ -816,11 +1115,11 @@
         </details>
         <details class="faq-item">
           <summary>Will AI talk to my customers, and how do I stay in control?</summary>
-          <p>No. A named person approves every estimate before anything reaches your customer. You start in Shadow mode, where nothing is sent while we compare with your own estimates.</p>
+          <p>No. A named person approves every quote before anything reaches your customer. You start in Shadow mode, where nothing is sent while we compare with your own quotes.</p>
         </details>
         <details class="faq-item">
           <summary>How long does it take to get started?</summary>
-          <p>Every engagement starts with a free consultation, then a fixed-scope pilot on the single stage costing you the most. We agree the scope and price up front, and we give a timeline once we have seen your workflow. We expand to the rest of the lifecycle once we have compared the pilot with your own estimates.</p>
+          <p>Every engagement starts with a free consultation, then a fixed-scope pilot on the single stage costing you the most. We agree the scope and price up front, and we give a timeline once we have seen your workflow. We expand to the rest of the lifecycle once we have compared the pilot with your own quotes.</p>
         </details>
         <details class="faq-item">
           <summary>How much does it cost?</summary>
@@ -982,6 +1281,51 @@
       });
     })();
 
+  </script>
+  <script>
+    // Walkthrough: Next, Back, click a step, or Play all (stops on any click).
+    (function () {
+      var wt = document.getElementById('wt');
+      if (!wt) { return; }
+      wt.classList.add('wt-js');
+      var steps = wt.querySelectorAll('.wt-step');
+      var nav = wt.querySelectorAll('#wt-nav li');
+      var back = document.getElementById('wt-back');
+      var next = document.getElementById('wt-next');
+      var play = document.getElementById('wt-play');
+      var replay = document.getElementById('wt-replay');
+      var count = document.getElementById('wt-count');
+      var teamAt = [0, 0, 0, 1, 1, 2, 2, 2, 3];
+      var i = 0, n = steps.length, timer = null;
+      function stop() { if (timer) { clearInterval(timer); timer = null; play.textContent = 'Play all'; } }
+      function show(k) {
+        i = k;
+        steps.forEach(function (s, j) { s.classList.toggle('current', j === i); });
+        nav.forEach(function (li, j) {
+          li.classList.toggle('current', j === i);
+          li.classList.toggle('done', j < i);
+          if (j === i) { li.setAttribute('aria-current', 'step'); } else { li.removeAttribute('aria-current'); }
+        });
+        count.textContent = 'Step ' + (i + 1) + ' of ' + n;
+        document.getElementById('wt-ai-n').textContent = String(i + 1);
+        document.getElementById('wt-team-n').textContent = String(teamAt[i] || 0);
+        back.disabled = i === 0;
+        next.hidden = i === n - 1;
+        replay.hidden = i !== n - 1;
+        if (i === n - 1) { stop(); }
+      }
+      next.addEventListener('click', function () { stop(); if (i < n - 1) { show(i + 1); } });
+      back.addEventListener('click', function () { stop(); if (i > 0) { show(i - 1); } });
+      replay.addEventListener('click', function () { stop(); show(0); next.focus(); });
+      nav.forEach(function (li, j) { li.addEventListener('click', function () { stop(); show(j); }); });
+      play.addEventListener('click', function () {
+        if (timer) { stop(); return; }
+        if (i === n - 1) { show(0); }
+        play.textContent = 'Pause';
+        timer = setInterval(function () { if (i < n - 1) { show(i + 1); } else { stop(); } }, 4000);
+      });
+      show(0);
+    })();
   </script>
   <script src="track.js" defer></script>
 </body>
