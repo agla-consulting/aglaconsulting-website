@@ -3,6 +3,8 @@
 
 # Local drafts and source files that should never be published
 *-preview.html
+# Full-size headshot originals (the site uses the resized copies)
+Professionalheadshot-*.png
 *.pdf
 *.psd
 *.zip
