@@ -175,7 +175,6 @@
       "@type": "Person",
       "@id": "https://aglaconsulting.com/#steve-heienickle",
       "name": "Steve Heienickle",
-      "jobTitle": "Co-founder",
       "worksFor": {
         "@id": "https://aglaconsulting.com/#business"
       },
@@ -196,7 +195,6 @@
       "@type": "Person",
       "@id": "https://aglaconsulting.com/#mo-mushtaque",
       "name": "Mo Mushtaque",
-      "jobTitle": "Co-founder",
       "worksFor": {
         "@id": "https://aglaconsulting.com/#business"
       },
@@ -204,6 +202,19 @@
       "url": "https://aglaconsulting.com/#team",
       "sameAs": [
         "https://www.linkedin.com/in/mmushtaque/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aglaconsulting.com/#mike-messmer",
+      "name": "Mike Messmer",
+      "worksFor": {
+        "@id": "https://aglaconsulting.com/#business"
+      },
+      "image": "https://aglaconsulting.com/mike-messmer-headshot.jpg",
+      "url": "https://aglaconsulting.com/#team",
+      "sameAs": [
+        "https://www.linkedin.com/in/mike-messmer-51b588a/"
       ]
     },
     {
@@ -419,9 +430,10 @@
     .founder { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px -12px rgba(15, 23, 42, 0.15); }
     .founder-photo { width: 180px; height: 180px; border-radius: 9999px; overflow: hidden; margin: 0 auto 18px; background: #f1f5f9; }
     .founder-photo img, .founder-photo picture { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-    .founder h3 { font-size: 1.375rem; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
-    .founder-role { color: #2563eb; font-weight: 600; margin-bottom: 16px; }
-    @media (max-width: 640px) { .founders { grid-template-columns: 1fr; } }
+    .founder h3 { font-size: 1.375rem; font-weight: 800; color: #0f172a; margin-bottom: 16px; }
+    .founders-3 { max-width: 1100px; grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 900px) { .founders-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .founders, .founders-3 { grid-template-columns: 1fr; } }
     /* Hero */
     .hero { padding-top: 140px; padding-bottom: 60px; padding-left: 24px; padding-right: 24px; max-width: 1200px; margin: 0 auto; text-align: center; }
     .badge { display: inline-block; background-color: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); font-size: 0.875rem; font-weight: 600; padding: 4px 14px; border-radius: 9999px; margin-bottom: 20px; }
@@ -970,20 +982,22 @@
 
     <!-- Who you'll work with -->
     <section id="team" class="services-section" aria-labelledby="team-title">
-      <h2 class="section-title" id="team-title">Who You'll Work With</h2>
-      <p class="section-subtitle">Meet co-founders Steve Heienickle and Mo Mushtaque. Together they bring more than 50 years of experience in consulting, solutions delivery leadership and operations, for clients from owner-operated businesses to large enterprises.</p>
-      <div class="founders">
+      <h2 class="section-title" id="team-title">Meet the Team</h2>
+      <div class="founders founders-3">
         <article class="founder">
           <div class="founder-photo"><picture><source srcset="steve-heienickle-headshot.webp" type="image/webp"><img src="steve-heienickle-headshot.jpg" alt="Steve Heienickle" width="180" height="180" loading="lazy" decoding="async"></picture></div>
           <h3>Steve Heienickle</h3>
-          <p class="founder-role">Co-founder</p>
           <a class="team-linkedin" href="https://www.linkedin.com/in/steveheienickle" target="_blank" rel="noopener" aria-label="Steve Heienickle on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
         </article>
         <article class="founder">
           <div class="founder-photo"><img src="mo-mushtaque-headshot.jpg" alt="Mo Mushtaque" width="180" height="180" loading="lazy" decoding="async"></div>
           <h3>Mo Mushtaque</h3>
-          <p class="founder-role">Co-founder</p>
           <a class="team-linkedin" href="https://www.linkedin.com/in/mmushtaque/" target="_blank" rel="noopener" aria-label="Mo Mushtaque on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        </article>
+        <article class="founder">
+          <div class="founder-photo"><img src="mike-messmer-headshot.jpg" alt="Mike Messmer" width="180" height="180" loading="lazy" decoding="async"></div>
+          <h3>Mike Messmer</h3>
+          <a class="team-linkedin" href="https://www.linkedin.com/in/mike-messmer-51b588a/" target="_blank" rel="noopener" aria-label="Mike Messmer on LinkedIn (opens in a new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
         </article>
       </div>
     </section>
